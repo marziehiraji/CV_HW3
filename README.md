@@ -66,11 +66,6 @@ Outputs go to `results/`: `metrics.csv` (one row per image and method),
 - `gmm_color_pos` — diagonal-covariance GMM on Lab + lambda * (x, y)
 - `ward_color_pos` — Ward linkage on Lab + lambda * (x, y)
 
-## Reports
-
-- `report/HW3_ImageSegmentation_Report.pdf` / `.docx` (English)
-- `report/HW3_گزارش_بخش‌بندی_تصویر.pdf` / `.docx` (فارسی)
-
 ## Files
 
 ```
@@ -80,5 +75,4 @@ src/prepare_data.py dataset loading, ground-truth parsing, resize policy
 src/segmentation.py the four clustering methods + feature construction
 src/evaluation.py   mIoU (Hungarian), ARI, boundary F
 src/viz.py          figures
-tools/              scripts that build the reports (PDF/DOCX)
 ```
