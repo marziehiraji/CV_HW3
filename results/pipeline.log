@@ -1,0 +1,41 @@
+split sizes: {'train': 200, 'val': 100, 'test': 200}
+reusing selection: k=6, lambda=2.0
+[stage 2] final evaluation on the test split
+  test images: 200
+  resuming: 800 (image, method) rows already done
+  10/200 images touched (0s)
+  20/200 images touched (0s)
+  30/200 images touched (0s)
+  40/200 images touched (0s)
+  50/200 images touched (0s)
+  60/200 images touched (0s)
+  70/200 images touched (0s)
+  80/200 images touched (0s)
+  90/200 images touched (0s)
+  100/200 images touched (0s)
+  110/200 images touched (0s)
+  120/200 images touched (0s)
+  130/200 images touched (0s)
+  140/200 images touched (0s)
+  150/200 images touched (0s)
+  160/200 images touched (0s)
+  170/200 images touched (0s)
+  180/200 images touched (0s)
+  190/200 images touched (0s)
+  200/200 images touched (0s)
+  rows: 800/800 (complete=True)
+          method  mean_miou  mean_ari  mean_bf  mean_runtime_s  mean_regions
+   gmm_color_pos   0.376533  0.359563 0.525445        0.097650           6.0
+    kmeans_color   0.231884  0.190871 0.429030        0.085216           6.0
+kmeans_color_pos   0.315812  0.289501 0.460149        0.105107           6.0
+  ward_color_pos   0.321543  0.293500 0.461926        1.167884           6.0
+[stage 3] figures
+  figures written to /home/z/my-project/download/image_segmentation_hw3/results/figures
+
+=== SUMMARY (test split) ===
+k = 6, lambda = 2.0, seed = 42
+          method  mean_miou  mean_ari  mean_bf  mean_runtime_s  mean_regions
+   gmm_color_pos   0.376533  0.359563 0.525445        0.097650           6.0
+    kmeans_color   0.231884  0.190871 0.429030        0.085216           6.0
+kmeans_color_pos   0.315812  0.289501 0.460149        0.105107           6.0
+  ward_color_pos   0.321543  0.293500 0.461926        1.167884           6.0

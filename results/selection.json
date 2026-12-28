@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "val_subset_size": 30,
+  "lambda_scores": {
+    "0.0": 0.14302441742733665,
+    "0.25": 0.16273337395825674,
+    "0.5": 0.19327824430108487,
+    "1.0": 0.21196850879579354,
+    "2.0": 0.23034883351338822
+  },
+  "k_scores": {
+    "4": 0.22942332623184977,
+    "6": 0.24127900461039825,
+    "8": 0.23034883351338822,
+    "12": 0.1979778661767684,
+    "16": 0.16909587226819806
+  },
+  "lambda_best": 2.0,
+  "k_best": 6,
+  "lambda_used_gmm_ward": 2.0,
+  "selection_criterion": "mean ARI over validation subset",
+  "note": "lambda sweep performed for kmeans_color_pos; GMM and Ward reuse lambda=0.5 unless the sweep says otherwise. k fixed for all methods to keep the number of regions comparable."
+}
